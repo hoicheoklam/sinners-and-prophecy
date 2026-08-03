@@ -29,6 +29,30 @@ Optional parameters:
 2. Do not upload this ZIP to a public GitHub Release while it contains third-party assets you do not own.
 3. Share checksum with testers so they can verify file integrity.
 
+## Publish To GitHub Releases
+
+If you still want a downloadable file on the GitHub Release page, you can publish the generated ZIP as a release asset.
+
+Create a draft release (recommended first):
+
+```powershell
+./scripts/publish-github-release.ps1
+```
+
+Publish immediately (non-draft):
+
+```powershell
+./scripts/publish-github-release.ps1 -Publish
+```
+
+Custom tag/title/repo example:
+
+```powershell
+./scripts/publish-github-release.ps1 -Tag "v0.1.0-demo" -Title "Demo v0.1.0" -Repo "mikotokuroko/sinners-and-prophecy"
+```
+
+The script validates that `GenshinImpactDemo.exe` and `UnityPlayer.dll` are both at the root of the ZIP so users can extract and run correctly.
+
 ## Preconditions
 
 The script expects these local entries in `demo/`:
