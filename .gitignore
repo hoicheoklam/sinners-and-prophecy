@@ -56,3 +56,6 @@ source/My project (1)/Assets/Plugins/ThirdParty/
 *.fbx
 *.mp3
 *.wav
+
+# Local private release artifacts
+release-artifacts/

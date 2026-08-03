@@ -96,6 +96,10 @@ The GitHub repository is organized into two main areas:
 
 This project currently references image/model/audio assets that belong to miHoYo. If you do not have explicit permission to redistribute them, do not push those assets to a public repository. In that case, keep the repo private or replace the unlicensed content before publishing.
 
+### Private Demo Distribution
+
+If you need to share a runnable demo privately while keeping this repository public, use the local packaging workflow documented in `PRIVATE_RELEASE_WORKFLOW.md`.
+
 
 
 
