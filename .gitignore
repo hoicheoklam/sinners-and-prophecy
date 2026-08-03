@@ -1,0 +1,58 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+source/**/[Ll]ibrary/
+source/**/[Tt]emp/
+source/**/[Oo]bj/
+source/**/[Ll]ogs/
+source/**/[Uu]ser[Ss]ettings/
+
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+source/**/.vs/
+source/**/.idea/
+source/**/.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Build output
+demo/**/Library/
+demo/**/Temp/
+demo/**/Obj/
+demo/**/Logs/
+demo/**/UserSettings/
+demo/**/.vs/
+demo/**/Build/
+demo/**/Builds/
+demo/**/bin/
+demo/**/obj/
+demo/**/GenshinImpactDemo_BurstDebugInformation_DoNotShip/
+demo/GenshinImpactDemo_BurstDebugInformation_DoNotShip/
+
+# Public push safety for oversized/licensed runtime payload
+demo/GenshinImpactDemo_Data/
+demo/MonoBleedingEdge/
+
+# Unity generated files
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Public-repo licensing exclusions
+Assets/Plugins/ThirdParty/
+source/My project (1)/Assets/Plugins/ThirdParty/
+*.fbx
+*.mp3
+*.wav

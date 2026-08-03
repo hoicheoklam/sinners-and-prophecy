@@ -1,0 +1,32 @@
+# Unity text files
+*.cs text eol=crlf
+*.shader text eol=crlf
+*.cginc text eol=crlf
+*.compute text eol=crlf
+*.json text eol=crlf
+*.xml text eol=crlf
+*.txt text eol=crlf
+*.md text eol=crlf
+
+# Unity YAML serialization
+*.unity text eol=crlf
+*.prefab text eol=crlf
+*.asset text eol=crlf
+*.mat text eol=crlf
+*.meta text eol=crlf
+*.anim text eol=crlf
+*.controller text eol=crlf
+*.playable text eol=crlf
+*.overrideController text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
